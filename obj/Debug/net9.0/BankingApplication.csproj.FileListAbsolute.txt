@@ -1,0 +1,14 @@
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\obj\Debug\net9.0\BankingApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\obj\Debug\net9.0\BankingApplication.AssemblyInfoInputs.cache
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\obj\Debug\net9.0\BankingApplication.AssemblyInfo.cs
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\obj\Debug\net9.0\BankingApplication.csproj.CoreCompileInputs.cache
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\bin\Debug\net9.0\BankingApplication.exe
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\bin\Debug\net9.0\BankingApplication.deps.json
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\bin\Debug\net9.0\BankingApplication.runtimeconfig.json
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\bin\Debug\net9.0\BankingApplication.dll
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\bin\Debug\net9.0\BankingApplication.pdb
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\obj\Debug\net9.0\BankingApplication.dll
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\obj\Debug\net9.0\refint\BankingApplication.dll
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\obj\Debug\net9.0\BankingApplication.pdb
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\obj\Debug\net9.0\BankingApplication.genruntimeconfig.cache
+C:\Users\yaohx\OneDrive\Documents\IT 2040\BankingApplication\obj\Debug\net9.0\ref\BankingApplication.dll
